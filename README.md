@@ -5,9 +5,9 @@
 
 ## 当前进度
 
-2026-11-10：34 向量预算的论文顺序/K-means 视觉适配对照已保存部分结果。顺序方法及 K-means seed 0、1 完成全库评价；预登记 seed 2 在 corpus 258 出现空簇，依规则停止，未替换种子或修改算法。见[阶段报告](docs/research/Economics论文池化34向量对照阶段报告.md)、[交接材料](docs/handoff/Economics论文池化34向量对照交接材料.md)。这不是三种子完整验收。
+2026-11-10：34 向量预算的论文顺序/K-means 视觉适配对照已保存部分结果。顺序方法及 K-means seed 0、1 完成全库评价；预登记 seed 2 在 corpus 258 出现空簇，依规则停止，未替换种子或修改算法。这不是三种子完整验收。
 
-2026-11-10：已完成固定 top256 的层次池化预筛与完整 MaxSim 重排实验（全 452 页、232 题）。见[本次阶段报告](docs/research/Economics层次池化两阶段检索阶段报告.md)及[交接材料](docs/handoff/Economics层次池化两阶段检索交接材料.md)。本轮按用户最新授权自主执行，覆盖下文历史手动执行约定；本实验完成后停止。
+2026-11-10：已完成固定 top256 的层次池化预筛与完整 MaxSim 重排实验（全 452 页、232 题）。
 
 P0 环境与模型/数据准备已完成，依据本轮人工执行反馈及保留记录登记：
 独立 Conda 环境、GPU 版 PyTorch、Toolkit 依赖、Qdrant 服务、
@@ -134,27 +134,9 @@ QPS来自缓存查询预热后的三轮轮换测量，并发为1，不含查询�
 
 当前收尾：核对测量限制，整理环境快照、结果报告和交接清单。
 
-语义池化对照阶段报告：[Economics 语义池化对照阶段报告](toolkit-repro/docs/research/Economics语义池化对照阶段报告.md)；
-交接材料：[Economics 语义池化对照交接材料](toolkit-repro/docs/handoff/Economics语义池化对照交接材料.md)。
 records为本机证据目录，未随Git提交时，上述链接仅在本机可用。
 
-## 文档导航与整理边界
+## 复现资产
 
-文档归档已完成，入口见[文档导航](./docs/README.md)。
-
-- [研究核查与首选方案](./docs/research/复现项目核查与首选方案.md)
-- [研究交接说明](./docs/handoff/研究交接说明.md)
-- [Economics 语义池化对照交接材料](./docs/handoff/Economics语义池化对照交接材料.md)
-- [Economics 语义池化对照阶段报告](./docs/research/Economics语义池化对照阶段报告.md)
-- [复现窗口起始消息](./docs/handoff/新窗口首条消息.txt)
-- [历史启动提示词](./docs/handoff/新窗口启动提示词.md)
-- [历史 README](./docs/handoff/history/)
-- [整理前原文备份与迁移记录](./docs/archive/)
-
-研究文档保留各自编写时点的事实和判断，不作为当前进度记录。
-历史提示词中的旧行动建议不覆盖当前执行计划和人工操作要求。
-执行计划继续保留根目录原路径。
-
-文档整理、环境准备、正确性检查和正式实验均由用户手动执行。
 模型、数据、作者源码、独立Conda环境、Qdrant volume和历史records保留原位置。
 旧layoutpatch的代码、环境、模型、缓存与实验记录保持隔离。
