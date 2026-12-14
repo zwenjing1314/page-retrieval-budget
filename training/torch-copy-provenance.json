@@ -1,0 +1,14 @@
+{
+  "source": "C:\\Users\\WenJing\\anaconda3\\envs\\page-retrieval-budget\\Lib\\site-packages",
+  "destination": "training\\.venv\\Lib\\site-packages",
+  "roots": [
+    "functorch",
+    "torch",
+    "torch-2.6.0+cu124.dist-info",
+    "torchgen"
+  ],
+  "source_record_sha256": "2ae817b12423f7ee54aff9d660b39122e147a1188cf22f626c3b0cbb5b76e923",
+  "method": "independent file copies; no source modifications",
+  "files_verified": 12963,
+  "verified_tree_sha256": "887b1d4fcf97cc46dd8833d8beb208e9ca2e7ec5993dd98b828c6b5cdfd59f1e"
+}

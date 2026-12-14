@@ -1,0 +1,13 @@
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.6.0
+datasets==3.5.0
+numpy==2.4.6
+scipy==1.17.1
+pillow==11.2.1
+configue==5.0.0
+typer==0.15.2
+psutil==7.0.0
+pytest==8.3.5

@@ -1,0 +1,83 @@
+{
+  "status": "source_audit_only_not_executable",
+  "target": "Light-ColPali experiments in arXiv:2506.04997v1, Table 2 PaliGemma-3B block",
+  "training_launch_ready": false,
+  "paper": {
+    "url": "https://arxiv.org/abs/2506.04997",
+    "inspected_version": "2506.04997v1",
+    "html_sha256": "9e6918d535152d9c8efd3c3a8d90e84a3d52c767e758eec9733ad83ebfb2abe5"
+  },
+  "reported": {
+    "backbone_family": "PaliGemma-3B",
+    "original_patch_count": 1024,
+    "score": "sum over query tokens of maximum page-vector dot product",
+    "merging": "semantic hierarchical clustering based on cosine similarities; cluster member average",
+    "merging_location": "post-projector",
+    "merging_present_during": ["training", "inference"],
+    "merging_factors_table2": [4, 9, 25, 49],
+    "epochs_appendix_B2": 5,
+    "batch_size_literal_appendix_B2": 256,
+    "learning_rate_appendix_B2": 0.0005,
+    "lora_rank": 32,
+    "lora_alpha": 32,
+    "lora_scope_literal": "transformer layers within the language models",
+    "training_data_literal": "same training dataset used by original ColPali, over 130k queries",
+    "main_metric": "nDCG@5",
+    "evaluation_tasks": ["InfoVQA", "DocVQA", "ArxivQA", "TabFQuAD", "TAT-DQA", "Shift Project", "SlideVQA", "ChartQA", "MMLongBench-Doc 485 single-page questions"],
+    "mmlongbench_candidate_scope": "pages within the ground-truth PDF",
+    "full_representation_baseline": "fine-tuned under the same appendix B2 settings, not merely frozen v1.3",
+    "source_anchors": ["S3", "S5.SS1", "S5.SS2", "S5.SS3", "S5.T2", "S6.p3", "A2.SS1", "A2.SS2"]
+  },
+  "unresolved": {
+    "author_experiment_commit": null,
+    "initial_checkpoint_id_and_revision": null,
+    "initialization_from_vlm_or_existing_retrieval_adapter": null,
+    "processor_revision_and_exact_image_preprocessing": null,
+    "author_dependency_lock": null,
+    "clustering_library_version_and_linkage": null,
+    "clustering_input_geometry": null,
+    "factor_to_exact_cluster_count_and_tie_rule": null,
+    "special_page_tokens_in_storage_and_scoring": null,
+    "query_padding_augmentation_and_filtering": null,
+    "pooling_normalization_order": null,
+    "discrete_grouping_and_gradient_implementation": null,
+    "exact_loss_and_negative_sampling": null,
+    "batch_256_microbatch_accumulation_world_size_and_negative_pool": null,
+    "optimizer_scheduler_warmup_weight_decay": null,
+    "lora_target_regex_dropout_projection_training": null,
+    "training_data_revision_and_row_manifest": null,
+    "dev_split_and_checkpoint_selection": null,
+    "evaluation_revisions_qrels_and_precise_candidate_corpora": null,
+    "seed_and_repeated_runs": null,
+    "checkpoint_export_and_reload_recipe": null
+  },
+  "do_not_transfer": {
+    "table3": "8 A100, batch128, 2310 steps describe ColQwen2/Light-ColQwen2 timing; not verified Light-ColPali hardware recipe",
+    "temperature_0_07": "appendix B2 assigns this to DSE InfoNCE, not automatically Light-ColPali",
+    "ward128": "project-specific engineering adaptation, not one of Table2 factors under N=1024",
+    "upstream_yaml_defaults": "1 epoch, per-device batch4 and LR5e-5 are public framework defaults, not Light-ColPali paper settings"
+  },
+  "available_engineering_environment": {
+    "role": "locally checked reproduction scaffold, not author environment",
+    "source_commit": "cae32d372ce8ce40363f50283d81760d1e301424",
+    "python": "3.11.18",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.51.3",
+    "peft": "0.15.2",
+    "accelerate": "1.6.0",
+    "datasets": "3.5.0",
+    "scipy": "1.17.1",
+    "windows_tested": true,
+    "linux_tested": false
+  },
+  "followup_audit": {
+    "evidence_manifest": "training/sources/lineage-20261116T130728Z/manifest.json",
+    "v1_3_card_conflict": "Same fixed card says 3 epochs in title, 5 in version section, 1 in generic parameters; none establishes Light-ColPali initialization/history",
+    "local_adapter_lineage": "PT base dependency corroborated by adapter_config.json; author Light-ColPali checkpoint remains unknown",
+    "observed_head_scope": "README and pooler only at 97487f8871ff4d5d2284411fe61bdcd2cfe99894; not a full latest-source audit",
+    "separate_adaptation_recipe": "training/configs/light-colpali-inspired-stage1.json",
+    "cpu_preflight_report": "training/runs/recipe-preflight-20261116-01/report.json",
+    "new_real_training_run": false
+  },
+  "next_gate": "Explicit adaptation smoke recipe now prepared and CPU-preflight checked; real model validation and formal data/negative-pool/evaluation protocol remain pending. Preserve author unknowns."
+}

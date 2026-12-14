@@ -1,0 +1,22 @@
+{
+  "purpose": "single-shard development comparison, not independent external validation",
+  "source": "vidore/colpali_train_set",
+  "revision": "e13d3594064836f7fd69fad7e3d2b51065b335c7",
+  "shard": "train-00000-of-00082.parquet",
+  "sha256": "4a24074f132b60071fa005c6a232b344f242d491bfe312c878e39f69893a365d",
+  "sampling": "PDF UUIDs only, sort by sha256(seed|filename|query), one record per document, normalized question and decoded RGB image; exclude official test and smoke document IDs and queries",
+  "train": 96,
+  "dev": 48,
+  "evaluation": "all 48 development pages, one annotated positive per query, ties by candidate manifest order, nDCG@5 primary; nDCG@10, Recall@1/5/10",
+  "model_config": "training/configs/light-colpali-inspired-stage1.json",
+  "seed": 20261116,
+  "k": 128,
+  "learning_rate": 0.0005,
+  "microbatch": 2,
+  "accumulation": 1,
+  "world_size": 1,
+  "steps": 48,
+  "selection": "final update fixed before any scores; no checkpoint search",
+  "controls": ["frozen full 1024 patches", "frozen Ward128", "Ward128 after standard MaxSim fine-tuning"],
+  "final_evaluation": "reserve external material pending corpus/qrels and training overlap audit; no Economics selection"
+}

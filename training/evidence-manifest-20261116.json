@@ -1,0 +1,62 @@
+{
+  "upstream_url": "https://github.com/illuin-tech/colpali",
+  "upstream_commit": "cae32d372ce8ce40363f50283d81760d1e301424",
+  "upstream_clean": true,
+  "upstream_files": {
+    "scripts/train/train_colbert.py": "32d32dd63b199a5b8e3aede87f12d25bb25fc0c914ec38ac3a490e3ecea8843f",
+    "colpali_engine/trainer/colmodel_training.py": "023b2abe1141952f7ba80d8dae7b2c8a75601d543c2bfb79ecb51676ed729b88",
+    "colpali_engine/trainer/contrastive_trainer.py": "8d40a7b2517508ab9db1fc30c61a449275497ced107cdae0cb0a9fa4f0782d76",
+    "colpali_engine/collators/visual_retriever_collator.py": "724e2c684b6c7dfd401e604311a41d9d487898ee269a544983a2592a361f608a",
+    "colpali_engine/models/paligemma/colpali/modeling_colpali.py": "81e51f7790865d8c56081a5d18ea110b92f8f7bb0e51ee2970b2428c830a210f",
+    "colpali_engine/models/paligemma/colpali/processing_colpali.py": "5f23d6df048c3db19a8f5952a8df3d44c0e6b9b31834c3b312eb1e981d42c5e8",
+    "colpali_engine/loss/late_interaction_losses.py": "a7b18b92002fe867f59407653ff0b225b5e510e341337811f6e3e79f2e427abe",
+    "colpali_engine/utils/dataset_transformation.py": "d4529f0a5833aa63b016bf572570319ffb0a52c41f1a216d026b6350dcb39853",
+    "scripts/configs/pali/train_colpali_model.yaml": "c73ac03537b177e59252375e6cf8bb94c3a610ead7a46ddbf1dd12f1d86ce110",
+    "scripts/configs/tr_args/default_tr_args.yaml": "34038cee920eefef564a74d8cc46c9a0a67d06f31d9900e9edd5076e67ad2424",
+    "pyproject.toml": "54535e2c3224b2f8a902953a35873beed56f290e46f4ec34d68e1dd094804eec",
+    "LICENSE": "ddea93053b3bfd3ed3b7d09b5737c22887e9476ffea042dd3c274cd36efecdfc"
+  },
+  "local_code": {
+    "training\\src\\check_components.py": "d102b83e75597c18a17a6f959cd1c7f6467bf2dc3b2d81fccf8b4d74e723c7f8",
+    "training\\src\\check_upstream_cli.py": "22c5fc03e1a298a1b3f498adb4051132b79f5506e8aaddf44145015aa870433f",
+    "training\\src\\compression.py": "db480b670a990ff11d6e2f337d90c5552e686f3dda525e6b2decc4314dd0ccb6",
+    "training\\src\\export_smoke_index.py": "93ca5f243775d2c732136e9dfb555748c92bda89243b880518de660a14cde294",
+    "training\\src\\smoke_train.py": "cedd1b84f39449b0aa8de8d1d009d002ba4a49e750b610f5066bc23db63a3ed7",
+    "training\\src\\tiny_fixture.py": "a402e337e449af22ad9b6baca41453e0f29bc4bbf3394e88d9fa2f90709b6ada",
+    "training\\src\\trainer.py": "655deacd3506f432af667d9d50d3420ab4cb04765cccec56396c2a26490c1f7b",
+    "training\\audit_all_metadata.py": "00f19a9282fbcdc86172547d7203c4d40cb93d2224bcf29c250651cce414d6e0",
+    "training\\audit_data_metadata.py": "91bb17995c3102d15bb8a319b8e5e28e28479af31a16d150ed094cb93781e7b6",
+    "training\\audit_sources.py": "95d277a88b293a3d29b2383a09ef6c4bfa806db574c43a476112e64334ad3ee8",
+    "training\\download_smoke_assets.py": "a7403819acc19509ed56704a9eacf993cc601f904a050350c6432ef2b5cf397d",
+    "training\\download_smoke_data.py": "e84a148b8be11234ec18b64649a8a725b5a2920594b40a2d0195d6fb7e0a0676",
+    "training\\run_guard.py": "a3422cc0b544ce95cfa506ee7d388dfb979a206d3fe1de0fc756315f77217949"
+  },
+  "sources": {
+    "sources\\audit-20261116T055355Z\\author-github.html": "9de0475c15a9e659f9e6c20ddaeb61fc037746c244f3264c86e3dc778be69f6f",
+    "sources\\audit-20261116T055355Z\\author-homepage.html": "453bf12e9b07194fa46947030d8f7455260b9a7982ece2b5d16bd3396526160c",
+    "sources\\audit-20261116T055355Z\\colpali-train-card.md": "3dffd2dda87406a4135703d2d324e7bc4f61de6eda2be27e8d4a619b49fa436e",
+    "sources\\audit-20261116T055355Z\\colpali-train-metadata.json": "75ba31f72ed0f35f79f02153c64570a48602c76b27ce879146aea8f5839129ca",
+    "sources\\audit-20261116T055355Z\\dataset-sample.json": "4a7a626dab0b8c6757a8e6bf9786bb14a4d0a2447856e9a54774378356d54a21",
+    "sources\\audit-20261116T055355Z\\dataset-tree.json": "2bd4d22a5be78f5e34a64500ea323cbfc59ec68f01db719e4843f5085f3a9fc9",
+    "sources\\audit-20261116T055355Z\\github-author-search.json": "503ad8d46f02a1d082e2518f5ff6afcdd82a8ab18f36ec9e2c363a162cec0f50",
+    "sources\\audit-20261116T055355Z\\github-light-search.json": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "sources\\audit-20261116T055355Z\\github-readme-search.json": "066cfb479b9a398e8a2453d2e44a64133ff77937cf878f846032663697a1b2ab",
+    "sources\\audit-20261116T055355Z\\github-title-search.json": "a3cdebef6807c12fbe79aa968d2aecb57d893d6a252eb3a3f96624bb5bc3081e",
+    "sources\\audit-20261116T055355Z\\hf-light-models.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "sources\\audit-20261116T055355Z\\light-paper-latest.html": "9e6918d535152d9c8efd3c3a8d90e84a3d52c767e758eec9733ad83ebfb2abe5",
+    "sources\\audit-20261116T055355Z\\light-paper-v1.html": "9e6918d535152d9c8efd3c3a8d90e84a3d52c767e758eec9733ad83ebfb2abe5",
+    "sources\\audit-20261116T055355Z\\light-paper-v1.txt": "1b855563df0d0b0f046066a5e0d7f8effe673ab604ec289e36b9854562fd3cbf",
+    "sources\\audit-20261116T055355Z\\manifest.json": "452daefc6f57a50ad9d6ecdb0948aa1b2ba675eae6ae13d8caf7def63f60fb44"
+  },
+  "completed_reports_at_manifest_time": {
+    "runs\\compressed-gradient-tiny-20261116-01\\report.json": "7f92b054e225901dd8ffe414f3e52503a0f3ea2d48b7a6cb147f44960eb2433e",
+    "runs\\compressed-real-local-20261116-01\\report.json": "07e2181e6b93f6cf250713c65b8c9f4a2b20f67db428b9be7517dd303039ecb2",
+    "runs\\data-entry-metadata-20261116-01\\report.json": "cd4390f07da1c412f64539c2afd716f7330b8a8828f248116e9d02716f7c8e72",
+    "runs\\flat-index-export-20261116-01\\report.json": "0a54b53d422fdf20376f65e2a5e12b0c8060d5462d55babcb410ff085f46bb43",
+    "runs\\upstream-cli-tiny-20261116-01\\report.json": "e987e552400e3ab612f948b2adb12f31cd4f0a0e65640a77696eba2e8f5b99af",
+    "runs\\upstream-gradient-tiny-20261116-01\\report.json": "22c353f1e610304ed4a8c2c0ec5c464ff0284c505c8cf0385986240c6f62a99a",
+    "runs\\upstream-real-local-20261116-01\\report.json": "d85432b25a26bb0bff181b85a1eb413aff9299a24d10711d4c725ded31e498c0",
+    "runs\\upstream-real-local-20261116-02\\report.json": "4b4acc7ec5139e56070db2e70a10ba1c9e9b614bca07a90799ebb4f12e98aae4",
+    "runs\\ward-components-20261116-01\\report.json": "dac2d7a2bd5c7c7ac93b1abfedf3f9ef7bf47e7ad0c3a24156e6b577a1995669"
+  }
+}

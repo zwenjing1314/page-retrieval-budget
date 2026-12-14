@@ -1,0 +1,18 @@
+{
+  "status": "historical_engineering_adaptation_draft_not_current_paper_reproduction_recipe",
+  "current_scope_note": "User requires Light-ColPali paper recipe and complete training flow audit before resource selection or further training. See light-colpali-paper-recipe.json. Preserve this K128 draft for traceability; do not launch it as paper reproduction.",
+  "cloud_authorization": {"gpu": "single A100 80GB", "max_first_session_hours": 2, "max_total_usd": 10, "instance_status": "user will choose platform and provide instance; not launched"},
+  "method": "ColPali-v1.3 + original-embedding Euclidean Ward K128 + standard MaxSim compression-aware LoRA fine-tuning",
+  "identity": "baseline built following Light-ColPali ideas; not strict reproduction",
+  "upstream_commit": "cae32d372ce8ce40363f50283d81760d1e301424",
+  "base_revision": "30ab955d073de4a91dc5a288e8c97226647e3e5a",
+  "adapter_revision": "b5c6dd62125326e6f0b540c1f7b36e901cdc0a11",
+  "dataset_revision": "e13d3594064836f7fd69fad7e3d2b51065b335c7",
+  "representation": {"image_patches": 1024, "representatives": 128, "dim": 128, "stored_dtype": "float16", "raw_bytes_per_page": 32768, "group_gradient": false, "mean_gradient": true},
+  "query_rule": "attention_mask AND input_id>=4, retain Query prefix, exclude pad/BOS/EOS; fail on empty",
+  "training": {"initialize_from": "existing v1.3 adapter, continue same adapter", "lora_r": 32, "lora_alpha": 32, "lora_dropout": 0.1, "parameter_scope": "language_model q/k/v/o/gate/up/down and custom_text_proj LoRA only", "loss": "upstream ColbertPairwiseCELoss: softplus(hardest in-batch negative minus diagonal positive)", "microbatch_proposed": 4, "gradient_accumulation_proposed": 4, "negatives_per_query": 3, "cross_batch_or_cross_gpu_negatives": false, "learning_rate": 0.00005, "optimizer": "adamw_torch", "compute_dtype": "bfloat16", "gradient_checkpointing": true, "seed": 20261116, "pilot_train_rows_proposed": 4096, "pilot_dev_queries_proposed": 512, "max_optimizer_steps_proposed": 256},
+  "data_gate": "document-group and exact-duplicate audit, selected original image hash audit, exclusions of smoke documents, frozen sample manifests and external overlap assessment must precede formal run",
+  "checkpoint_rule_proposed": "evaluate fixed dev candidate corpus at steps 64/128/192/256; choose highest nDCG@5, exact tie selects earliest; save final separately",
+  "evaluation": {"primary": "nDCG@5", "secondary": ["nDCG@10", "Recall@10", "Recall@100"], "economics_role": "previously explored, never unseen confirmation", "final_holdout": "not yet locked; do not claim unseen generalization", "all_encodings_new_checkpoint": true},
+  "candidate": {"weighted_top_k": "not implemented, novelty and post-baseline diagnosis pending"}
+}
