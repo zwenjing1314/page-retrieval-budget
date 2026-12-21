@@ -1,0 +1,6 @@
+{
+  "reference_inputs": "runs/reference-audit/inputs.json",
+  "model_initialization_from": "training/configs/light-colpali-inspired-stage1.json",
+  "economics": "toolkit-repro/data/economics_reports_v2-76fe40166ba07b1bf50457f5c6057cacdd045f10",
+  "upstream": "training/upstream/colpali"
+}

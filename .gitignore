@@ -6,4 +6,9 @@ toolkit-repro/records
 
 tmp
 /docs/
+/data/
+/runs/
+/src/**/__pycache__/
+/src/**/*.pyc
+/tests/**/__pycache__/
 /AGENTS.md
