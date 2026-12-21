@@ -12,3 +12,8 @@ tmp
 /src/**/*.pyc
 /tests/**/__pycache__/
 /AGENTS.md
+
+/复现交接清单.md
+/复现结果报告.md
+/复现执行计划与验收标准.md
+/回传原窗口摘要.md
