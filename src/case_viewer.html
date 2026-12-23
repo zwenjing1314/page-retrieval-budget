@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Economics · 页面匹配复查</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1280px;padding:16px 24px 36px;background:#f1f5f9;color:#132e47;font:16px/1.55 "Microsoft YaHei",sans-serif}
+h1,h2,h3,p{margin:0}h1{font-size:21px}h2{font-size:22px}h3{font-size:18px}
+header,.bar,nav,.controls,.chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,.bar{justify-content:space-between}
+a,.chips label,.controls label,summary{cursor:pointer;border-radius:6px;background:white;border:1px solid #b3c6d6;color:#164975;padding:5px 10px;text-decoration:none;font-weight:600}
+a:hover,label:hover,summary:hover{box-shadow:0 0 0 2px #119c92}
+a[aria-current],.on{color:white;background:#124776;border-color:#124776}
+nav{margin:10px 0}nav a{flex:auto;text-align:center}
+summary{display:inline-block;font-size:14px}summary:before{content:"＋ "}details[open]>summary:before{content:"－ "}
+.other a{display:inline-block;padding:3px 8px;margin:2px;font-size:14px}
+section,article{background:white;padding:14px 18px;border-radius:10px;border:1px solid #d7e2eb}
+.muted,small{color:#4e6476;font-size:14px}
+.result{margin:6px 0 10px;color:#075e59;font-weight:600}
+.chips{gap:6px;margin:6px 0}
+.chips label{padding:4px 9px;font:600 16px/1.4 Consolas,monospace}
+.chips .aux{background:#f0f3f7}
+.radio{position:absolute;width:1px;height:1px;opacity:0}
+.controls{font-size:14px;margin-top:8px}
+.controls label{padding:3px 8px}
+.controls summary{font-weight:400}
+.selected{margin-top:9px;font-variant-numeric:tabular-nums}
+main{display:grid;gap:15px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.legend{padding:11px 0;font-size:15px;display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+input[type=checkbox]{width:18px;height:18px;accent-color:#075e59}
+b{color:#b83900}strong{color:#006757}
+.metric{font-size:17px;margin:6px 0 2px;font-weight:bold}
+.frame{position:relative;width:100%;outline:1px solid #d7e2eb;overflow:hidden;margin-top:10px}
+.plane{position:relative}
+img{width:100%;display:block}
+svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.full{stroke:#ff5600;stroke-width:.15;fill:none}
+.cluster{fill:#00a48d;fill-opacity:.32;stroke:#007865;stroke-width:.05}
+.slice{display:none}
+.zoom{height:158px;overflow:hidden}
+.zoom .plane{position:absolute;top:50%;width:235%}
+
+.caption{margin-top:10px;font-size:14px;color:#476276}
+#guide:has(#hide:checked) svg{visibility:hidden}
+#guide:has(#compact:checked) .zoomblock{display:none}
+#guide:has(#wide:checked) main{grid-template-columns:1fr}
+footer{font-size:14px;color:#485e71;margin-top:14px}
+@media(max-width:810px){body{padding:10px}main{grid-template-columns:1fr}nav a{width:100%}section,article{padding:12px}h2{font-size:18px}}
+@media print{header,nav,details,.controls,.chips{display:none}article{break-inside:avoid}}
+/*STATE*/
+</style>
+</head>
+<body>
+<!--CONTENT-->
+<!--SOURCE-->
+<p>这里是页面模板。请打开<a href="../runs/capacity-guide/index.html">案例查看器</a>。</p>
+</body>
+</html>
