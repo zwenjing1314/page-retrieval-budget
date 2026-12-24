@@ -1,0 +1,41 @@
+{
+  "alias": "page_010",
+  "columns": [
+    "explicit",
+    "implicit"
+  ],
+  "pairs": {
+    "item_0021": [
+      "Who is the second vice-president of FDLI?",
+      "Who is the second vice-president?"
+    ],
+    "item_0068": [
+      "Who is the vice-chairman of FDLI?",
+      "Who is the vice-chairman?"
+    ],
+    "item_0069": [
+      "Who is the FDLI Chairman?",
+      "Who is the Chairman?"
+    ],
+    "item_0086": [
+      "Who does the FDLI Board Membership Include?",
+      "Who does the Board Membership Include?"
+    ],
+    "item_0112": [
+      "Who is the first vice-chairman of FDLI?",
+      "Who is the first vice-chairman?"
+    ],
+    "item_0127": [
+      "The FDLI industry Trustees are chosen from where?",
+      "The industry Trustees are chosen from where?"
+    ],
+    "item_0136": [
+      "who is the FDLI secretary and chairman",
+      "who is the secretary and chairman"
+    ],
+    "item_0153": [
+      "who is the FDLI treasurer ?",
+      "who is the treasurer ?"
+    ]
+  }
+}

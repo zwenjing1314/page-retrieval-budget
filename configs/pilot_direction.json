@@ -1,0 +1,15 @@
+{
+  "angle": 0.16,
+  "secondary_angle": 0.08,
+  "policy": "span",
+  "seeds": [
+    1729
+  ],
+  "tie": 1e-7,
+  "phash_limit": 6,
+  "primary": "concordant_family",
+  "min_groups_per_role": 2,
+  "bootstrap_draws": 10000,
+  "reference_queries": 28,
+  "permutation_limit": 5000
+}
