@@ -1,0 +1,17 @@
+{
+  "sources": ["economics", "shift"],
+  "angles": [0.16, 0.08],
+  "seeds": [11, 23, 37, 53, 71],
+  "strata": 4,
+  "capacity": 128,
+  "min_directions": 4,
+  "min_clusters": 16,
+  "layouts": {"wide": [16, 1], "balanced": [8, 2], "deep": [4, 4], "narrow": [8, 1], "expanded": [8, 4]},
+  "primary": ["wide", "balanced"],
+  "deploy": ["wide", "balanced", "deep", "span", "narrow", "expanded"],
+  "matched_random": ["wide", "balanced", "deep", "span"],
+  "precision": 0.00002,
+  "utility_tie": 1e-12,
+  "bootstrap": {"seed": 1729, "draws": 10000},
+  "time_limit_seconds": 1800
+}

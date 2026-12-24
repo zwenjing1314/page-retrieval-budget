@@ -1,0 +1,10 @@
+{
+  "sources": ["economics","shift"],
+  "clusters": 8,
+  "angles_radians": [0.08,0.16],
+  "primary_angle": 0.16,
+  "penalties": [0.0,1.0],
+  "precision_tolerance": 0.00002,
+  "depth": 10,
+  "max_hamming": 6
+}

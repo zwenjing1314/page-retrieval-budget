@@ -1,0 +1,11 @@
+{
+  "blocks": 6,
+  "neighbors": 4,
+  "wide_neighbors": 8,
+  "random_pool": 24,
+  "seed": 7123,
+  "margin_tolerance": 0.00002,
+  "token_tolerance": 0.000001,
+  "value_reference": 0.005,
+  "profiles": ["minimum_sse", "random_near", "dispersed"]
+}
